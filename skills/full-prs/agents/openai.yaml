@@ -1,0 +1,4 @@
+interface:
+  display_name: "Full PRs"
+  short_description: "Triage up to 30 open PRs, check with user, then merge or close"
+  default_prompt: "Use $full-prs to review up to 30 open PRs, show me the triage plan to approve before merging, then execute it."
